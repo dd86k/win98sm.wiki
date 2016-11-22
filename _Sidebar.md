@@ -1,4 +1,4 @@
-[Home](Home)
-[FAQ](FAQ)
-## Tutorials
-[Making your app](MakeYourApp)
+# [Home](Home)
+- [FAQ](FAQ)
+# Tutorials
+- [Making your app](MakeYourApp)
