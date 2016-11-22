@@ -3,6 +3,8 @@ Welcome to the Windows 98 Web Simulator wiki!
 # About
 Windows 98 Web Simulator is a pure HTML5, CSS3, and Javascript project.
 
+This project will never be monitized.
+
 My goal is to provide a nostalgic adventure through the past through the aid of current web technologies. Users will eventually make or port their own programs into Windows 98 Web Simulator.
 
 # History
