@@ -8,5 +8,6 @@
 # win98sm Development
 - Coding style
 
-# Tutorials
+# Documentation
 - [Making your app](MakeYourApp)
+- API
