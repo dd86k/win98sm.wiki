@@ -1,5 +1,6 @@
 # [Home](Home)
 - Browser compatibility 
+- [Creating an Issue](Creating an Issue)
 - [FAQ](FAQ)
 
 # Using the simulator
