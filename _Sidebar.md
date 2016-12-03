@@ -1,5 +1,6 @@
 # [Home](Home)
-- Browser compatibility 
+- Browser compatibility
+- [Changelog](Changelog)
 - [Creating an Issue](Creating an Issue)
 - [FAQ](FAQ)
 
