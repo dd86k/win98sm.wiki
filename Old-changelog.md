@@ -10,6 +10,7 @@ The startmenu was at a fixed dimension with a fixed background.
 Basically this was going on in my mind back in 2015. Enjoy.
 
 ## Old Changelog
+```
 *******************************************************
 *                      Buglist                        *
 *                                                     *
@@ -148,3 +149,4 @@ You can send ideas, suggestions, you know, stuff, to devddstuff@gmail.com!
 
 "A journey of a thousand miles begins with a single step."
  - Confucius
+```
