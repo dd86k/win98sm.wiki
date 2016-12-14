@@ -4,10 +4,10 @@
 - [Creating an Issue](Creating an Issue)
 - [FAQ](FAQ)
 
-# Using the simulator
+# User Manual
 - Accessing the start menu
 
-# win98sm Development
+# Development
 - Coding style
 
 # Documentation
