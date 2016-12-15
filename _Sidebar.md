@@ -6,10 +6,13 @@
 
 # User Manual
 - Accessing the start menu
+- Using the MS-DOS Prompt
 
 # Development
 - Coding style
 
 # Documentation
-- [Making your app](MakeYourApp)
+- [Dev center](Development Center)
 - API
+- Examples
+- Deleted articles
