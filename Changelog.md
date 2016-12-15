@@ -1,7 +1,7 @@
-### Version 0.6.0-git-9 (master)
-- Startmenu submenus. (indev)
-- Command prompt. (indev)
-- Log off dialog. (indev)
+### Version 0.6.0
+- Added Startmenu submenus.
+- Added MS-DOS Prompt.
+- Added Log off dialog.
 - New About icon.
 - API Changes.
 
