@@ -8,11 +8,14 @@
 - Accessing the start menu
 - Using the MS-DOS Prompt
 
-# Development
-- Coding style
-
 # Documentation
 - [Dev center](Development Center)
 - API
-- Examples
-- Deleted articles
+  - Controls
+    - Form
+    - Button
+    - ControlBox
+    - ProgressBar
+
+# Development
+- Coding style
