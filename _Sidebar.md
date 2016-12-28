@@ -10,12 +10,12 @@
 
 # Documentation
 - [Dev center](Development Center)
-- API
-  - Controls
-    - Form
-    - Button
-    - ControlBox
-    - ProgressBar
+- Form API
+  - Form
+  - Button
+  - ControlBox
+  - ProgressBar
+- Console API
 
 # Development
 - Coding style
